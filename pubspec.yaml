@@ -14,7 +14,7 @@ dependencies:
   dart_pg:
     path: packages/dart_pg
   desktop_drop: 0.7.1
-  file_picker: 11.0.3
+  file_picker: 13.6.3
   flutter:
     sdk: flutter
   flutter_riverpod: 3.4.2
